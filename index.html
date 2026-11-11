@@ -258,8 +258,8 @@
     <div class="project-head">
       <div>
         <p class="project-kicker mono" data-i18n="lora.kicker">Project onderzoek · PXL Digital Lora Project</p>
-        <h3 data-i18n="lora.title">LoRa GPS-tracker met Raspberry Pi-dashboard</h3>
-        <p class="entry-meta" data-i18n="lora.meta">Jaar 2, Project onderzoek (42EAI1100)</p>
+        <h3 data-i18n="lora.title">LoRa-weerstation met Raspberry Pi-dashboard</h3>
+        <p class="entry-meta" data-i18n="lora.meta">September 2025 – januari 2026 · Project onderzoek</p>
       </div>
       <div class="project-actions">
         <span class="project-status"><span class="status-dot"></span><span data-i18n="project.completed">Gerealiseerd</span></span>
@@ -268,11 +268,17 @@
     </div>
 
     <p class="project-summary" data-i18n="lora.summary">
-      Een batterijgevoede ESP32-zender meet locatie, temperatuur en lichtniveau en stuurt die via LoRa
-      (868 MHz) naar een Raspberry Pi 5. Daar worden de gegevens getoond op een Node-RED-dashboard
-      en op een LCD-scherm. Tijdens een veldtest haalde het systeem een betrouwbaar bereik van
-      ongeveer <strong>1,1 km</strong> met een eenvoudige gluestick-antenne.
+      Een batterijgevoede ESP32-sensorbox meet GPS-locatie, temperatuur en lichtniveau en stuurt die
+      via een Ebyte E220-900T22D op 868 MHz naar een Raspberry Pi 5. De ontvanger toont de data op
+      een Node-RED-dashboard en LCD-scherm. Tijdens een veldtest op de Corda Campus bereikte het
+      systeem betrouwbaar <strong>1,07 km</strong> in bebouwd gebied.
     </p>
+
+    <div class="industry-stats">
+      <div><strong>1,07 km</strong><span data-i18n="lora.rangeStat">betrouwbaar bereik</span></div>
+      <div><strong>143 mA</strong><span data-i18n="lora.activeStat">actieve cyclus</span></div>
+      <div><strong>86 mA</strong><span data-i18n="lora.sleepStat">light-sleep</span></div>
+    </div>
 
     <div class="project-slideshow" data-slideshow>
       <div class="slideshow-container">
@@ -294,7 +300,7 @@
         </div>
         <div class="slide">
           <img data-src="MapTestDistance.png" alt="Afstandstest op de kaart" loading="lazy">
-          <span class="caption" data-i18n="lora.caption5">Veldtest: bereik van ongeveer 1,1 km</span>
+          <span class="caption" data-i18n="lora.caption5">Veldtest: stabiel bereik van 1,07 km</span>
         </div>
         <button class="slide-prev" aria-label="Vorige foto">&#10094;</button>
         <button class="slide-next" aria-label="Volgende foto">&#10095;</button>
@@ -315,29 +321,49 @@
       <span class="tech-tag">C++ / Python</span>
     </div>
 
-    <details class="reflectie-block">
-      <summary data-i18n="lora.details">Systeemopbouw en resultaten</summary>
+    <details class="reflectie-block lora-reflection">
+      <summary data-i18n="lora.details">Mijn bijdrage en reflectie</summary>
       <div class="details-content">
-        <h4 data-i18n="lora.roleTitle">Mijn rol in het systeem</h4>
-        <p data-i18n="lora.contribution">
-          Ik schreef de application note van de zender, bouwde de ESP32-firmware met GPS en
-          temperatuurmeting, en ontwierp de batterijvoeding (Li-ion, TP4056-lader en step-up converter)
-          met stroommetingen van het slaapverbruik. Daarnaast werkte ik mee aan de Node-RED-flow
-          en het dashboard van de ontvanger.
-        </p>
-        <h4 data-i18n="lora.resultsTitle">Testresultaten en leerpunten</h4>
-        <div class="reflectie-steps">
+        <div class="lora-role">
+          <p class="details-eyebrow mono" data-i18n="lora.roleTitle">Mijn bijdrage en reflectie</p>
+          <p data-i18n="lora.contribution">
+            Binnen het team was ik verantwoordelijk voor de zender-sensorbox. Ik stond in voor de
+            hardware-assemblage, de ESP32-firmware en de communicatie tussen de sensorbox en de
+            Raspberry Pi. Tijdens het project ondervond ik problemen met de LoRa-communicatie en de
+            temperatuursensor. Door systematisch de bedrading, de pull-upweerstand, de UART-aansluitingen
+            en de RF-instellingen te controleren, vond ik de oorzaken van deze problemen.
+            Een belangrijk inzicht was dat niet elk probleem in de software zit. Hardwaredetails, zoals
+            een correcte 4,7 kΩ pull-upweerstand en de oriëntatie van de antenne, hadden een grote
+            invloed op het resultaat. Dankzij een verticale antennepolarisatie bereikten we een stabiele
+            afstand van 1,07 km. Ik heb geleerd om complexe systemen stap voor stap te testen: eerst
+            de sensor, daarna de ESP32, vervolgens de LoRa-verbinding en ten slotte het Node-RED-dashboard.
+            In een volgend project zou ik vanaf het begin meer aandacht besteden aan energiebeheer,
+            foutmeldingen en geautomatiseerde testen.
+          </p>
+        </div>
+        <div class="lora-results">
+          <p class="details-eyebrow mono" data-i18n="lora.resultsTitle">Van uitdaging naar inzicht</p>
+          <div class="reflectie-steps">
           <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="lora.rangeLabel">Bereik</span>
-            <p data-i18n="lora.rangeText">Ongeveer 1,1 km betrouwbare verbinding met een 15 cm gluestick-antenne.</p>
+            <span class="step-label mono" data-i18n="lora.challengeLabel">Uitdaging</span>
+            <p data-i18n="lora.challengeText">De data kwam onregelmatig aan en de DS18B20 gaf foutieve waarden, zoals -125 °C.</p>
           </div>
           <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="lora.powerLabel">Stroomverbruik</span>
-            <p data-i18n="lora.powerText">Ongeveer 90 mA in light-sleep en 150 mA actief, gemeten met een USB-tester.</p>
+            <span class="step-label mono" data-i18n="lora.solutionLabel">Oplossing</span>
+            <p data-i18n="lora.solutionText">Ik controleerde de hardware en communicatie stap voor stap: voedingsspanning, pull-upweerstand, pinout, UART en RF-adressering.</p>
           </div>
           <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="lora.learningLabel">Leerpunt</span>
-            <p data-i18n="lora.learningText">Regelgeving (ETSI EN 300 220: 14 dBm EIRP, 1 % duty cycle) bepaalt mee de instellingen van de module.</p>
+            <span class="step-label mono" data-i18n="lora.takeawayLabel">Wat ik meeneem</span>
+            <p data-i18n="lora.takeawayText">Bij een volgend project test ik elke schakel afzonderlijk voordat ik de volledige keten integreer: sensor, MCU, LoRa, gateway en dashboard.</p>
+          </div>
+          <div class="reflectie-step">
+            <span class="step-label mono" data-i18n="lora.resultLabel">Resultaat</span>
+            <p data-i18n="lora.resultText">Een betrouwbare verbinding van 1,07 km in bebouwd gebied, binnen de wettelijke ETSI-instellingen.</p>
+          </div>
+          <div class="reflectie-step">
+            <span class="step-label mono" data-i18n="lora.nextLabel">Volgende stap</span>
+            <p data-i18n="lora.nextText">Ik wil energiebeheer verbeteren met deep-sleep en systematische packet-lossmetingen toevoegen.</p>
+          </div>
           </div>
         </div>
       </div>

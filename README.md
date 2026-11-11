@@ -23,10 +23,11 @@ en industriële automatisering.
 Een geautomatiseerde productielijn met Beckhoff TwinCAT, TwinCAT Vision voor
 QR-scanning, MQTT-communicatie, een robotarm en een ESP32-mixer.
 
-### LoRa GPS-tracker
+### LoRa-weerstation
 
 Een IoT-project met ESP32, LoRa, GPS en een Raspberry Pi-dashboard voor het
-verzamelen en visualiseren van sensordata.
+verzamelen en visualiseren van sensordata. Tijdens de veldtest werd een stabiel
+bereik van 1,07 km in bebouwd gebied behaald.
 
 ### C programming & Minesweeper
 
