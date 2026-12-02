@@ -1,775 +1,135 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bowen Liang, Portfolio Elektronica-ICT</title>
-<meta name="description" content="Portfolio Elektronica-ICT van Bowen Liang voor Project X, PXL Hogeschool.">
-<meta name="theme-color" content="#1F3D2C">
-<link rel="stylesheet" href="style.css?v=intercom-layout-1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bowen Liang – Elektronica-ICT</title>
+<meta name="description" content="Portfolio van Bowen Liang, laatstejaarsstudent Elektronica-ICT aan PXL Hogeschool. Zoekt een stage vanaf februari 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<a class="skip-link" href="#top">Ga naar de inhoud</a>
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="#top">Bowen Liang</a>
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="topnav" data-i18n="menu">Menu</button>
-    <nav class="topnav" id="topnav">
-      <a href="#over-mij" data-i18n="nav.about">Over mij</a>
-      <a href="#vaardigheden" data-i18n="nav.skills">Vaardigheden</a>
-      <a href="#projecten" data-i18n="nav.projects">Projecten</a>
-      <a href="#github">GitHub</a>
-      <a href="#tijdlijn" data-i18n="nav.timeline">Tijdlijn</a>
-      <a href="#certificaten" data-i18n="nav.certificates">Certificaten</a>
-      <a href="#contact" data-i18n="nav.contact">Contact</a>
-    </nav>
-    <button class="language-toggle mono" id="languageToggle" type="button" aria-label="Switch language">EN</button>
-  </div>
+<a class="skip" href="#main"><span lang="nl">Naar de inhoud</span><span lang="en">Skip to content</span></a>
+<header class="top">
+  <a class="name" href="#">Bowen Liang</a>
+  <nav>
+    <a href="#projecten"><span lang="nl">Projecten</span><span lang="en">Projects</span></a>
+    <a href="#over"><span lang="nl">Over mij</span><span lang="en">About</span></a>
+    <a href="#contact">Contact</a>
+    <button type="button" id="lang" aria-label="Switch language"><span lang="nl">EN</span><span lang="en">NL</span></button>
+  </nav>
 </header>
 
-<main id="top">
-
-<!-- intro -->
-<section class="hero">
-  <div class="hero-inner">
-    <p class="hero-eyebrow mono" data-i18n="hero.eyebrow">PXL Hogeschool · Elektronica-ICT · Jaar 3</p>
-    <h1>Bowen <span class="hero-lastname">Liang</span></h1>
-    <p class="hero-role">
-      <span id="typing-text"></span><span class="cursor">|</span>
+<main id="main">
+<section class="intro">
+  <img class="photo" src="assets/bowen.jpg" alt="Bowen Liang" width="180" height="240">
+  <div>
+    <h1>Bowen Liang</h1>
+    <p class="lead" lang="nl">Laatstejaarsstudent Elektronica-ICT aan PXL Hogeschool, met een achtergrond in elektromechanica. Ik werk het liefst waar hardware en software samenkomen: microcontrollers, FPGA's, PLC's en de communicatie ertussen.</p><p class="lead" lang="en">Final-year Electronics-ICT student at PXL University of Applied Sciences, with a background in electromechanics. I like working where hardware meets software: microcontrollers, FPGAs, PLCs and the communication between them.</p>
+    <p class="status" lang="nl">Ik zoek een stage vanaf februari 2027 in embedded systemen, industriële automatisering of netwerken.</p><p class="status" lang="en">I'm looking for an internship from February 2027 in embedded systems, industrial automation or networking.</p>
+    <p class="actions">
+      <a class="btn" href="assets/cv/BowenLiangCVNL.pdf" lang="nl">Download cv (NL)</a>
+      <a class="btn" href="assets/cv/BowenLiangCVEN.pdf" lang="en">Download CV (EN)</a>
+      <a href="mailto:bowen.liang@student.pxl.be">bowen.liang@student.pxl.be</a>
+      <a href="https://github.com/BowenS123">GitHub</a>
     </p>
-    <p class="hero-desc">
-      <span data-i18n="hero.description">Student Elektronica-ICT met een sterke achtergrond in Elektromechanica. Ik combineer
-      hardware en software om processen slimmer en efficiënter te maken, van hands-on hardware
-      en PCB-ontwerp tot embedded code. Deze pagina bundelt mijn projecten en GitHub-werk.</span>
-    </p>
-    <div class="hero-links">
-      <a class="btn btn-primary" href="#projecten" data-i18n="hero.projects">Bekijk mijn projecten</a>
-      <a class="btn btn-ghost" href="https://github.com/BowenS123" target="_blank" rel="noopener" data-i18n="hero.github">GitHub-profiel</a>
-    </div>
-    <ul class="hero-facts" aria-label="Portfolio in cijfers">
-      <li><strong data-i18n="facts.hardware">Hardware + software</strong><span data-i18n="facts.hardwareSub">Van sensor tot dashboard</span></li>
-      <li><strong data-i18n="facts.projects">4 projecten</strong><span data-i18n="facts.projectsSub">Uitgewerkt en gedocumenteerd</span></li>
-      <li><strong>Elektronica-ICT</strong><span data-i18n="facts.studySub">PXL Hogeschool · jaar 3</span></li>
-    </ul>
   </div>
 </section>
 
-<!-- wie ben ik -->
-<section id="over-mij" class="section">
-  <h2 data-i18n="about.title">Over mij</h2>
-  <div class="about-layout">
-    <div class="about-content">
-      <p class="about-lead">
-        <span data-i18n="about.lead">Ik bouw systemen waarin hardware en software samenwerken, van sensor tot dashboard.</span>
-      </p>
-      <p>
-        <span data-i18n="about.p1">Ik ben Bowen Liang, student Elektronica-ICT met een achtergrond in Elektromechanica.
-        Als tech-enthousiasteling hou ik van nieuwe gadgets en zoek ik graag naar manieren
-        om processen te automatiseren en systemen slimmer te maken.</span>
-      </p>
-      <p>
-        <span data-i18n="about.p2">Mijn passie ligt bij <strong>hands-on hardware</strong>: het ontwerpen, solderen en testen van
-        fysieke opstellingen, printplaten (PCB's) en microcontrollers. Na mijn opleiding Elektromechanica
-        maakte ik de stap naar de digitale wereld om hardware naadloos te combineren met software.</span>
-      </p>
-      <p>
-        <span data-i18n="about.p3">Elektronica-ICT geeft me de tools om geautomatiseerde systemen van A tot Z te ontwerpen,
-        te programmeren en werkend op te leveren.</span>
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- vaardigheden -->
-<section id="vaardigheden" class="section section-alt">
-  <div class="section-inner">
-    <h2 data-i18n="skills.title">Mijn vaardigheden</h2>
-    <p class="section-lead" data-i18n="skills.lead">
-      Tijdens mijn opleiding ontwikkelde ik vaardigheden in programmeren, embedded systems,
-      FPGA-ontwikkeling, netwerken en industriële automatisering. Klik op een badge voor meer informatie.
-    </p>
-
-    <div class="skills-grid">
-
-      <div class="skill-category-card">
-        <h3 data-i18n="skills.programming">Programmeren</h3>
-        <p class="xfactor-sub" data-i18n="skills.programmingSub">Software en talen</p>
-        <div class="skill-badges">
-          <a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" alt="" data-mono="C" data-color="#5C6BC0">
-            <span>C</span>
-          </a>
-          <a href="https://isocpp.org/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="" data-mono="C++" data-color="#00599C">
-            <span>C++</span>
-          </a>
-          <a href="https://www.python.org/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" data-mono="Py" data-color="#3776AB">
-            <span>Python</span>
-          </a>
-          <a href="https://developer.nvidia.com/cuda-zone" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/nvidia/76B900" alt="" data-mono="CU" data-color="#76B900">
-            <span>CUDA</span>
-          </a>
-          <a href="https://code.visualstudio.com/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="" data-mono="VS" data-color="#007ACC">
-            <span>VS Code</span>
-          </a>
-          <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" data-mono="H5" data-color="#E34F26">
-            <span>HTML5</span>
-          </a>
-          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" data-mono="C3" data-color="#1572B6">
-            <span>CSS3</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="skill-category-card">
-        <h3 data-i18n="skills.embedded">Embedded systems</h3>
-        <p class="xfactor-sub" data-i18n="skills.embeddedSub">Hardware &amp; microcontrollers</p>
-        <div class="skill-badges">
-          <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/espressif/E7352C" alt="" data-mono="ES" data-color="#E7352C">
-            <span>ESP32</span>
-          </a>
-          <a href="https://www.arduino.cc/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/arduino/arduino-original.svg" alt="" data-mono="Ar" data-color="#00979D">
-            <span>Arduino</span>
-          </a>
-          <a href="https://www.infineon.com/cms/en/product/microcontroller/32-bit-psoc-arm-cortex-microcontrollers/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/infineon/006CB5" alt="" data-mono="PS" data-color="#006CB5">
-            <span>PSoC</span>
-          </a>
-          <a href="https://www.altium.com/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/altiumdesigner/A5915F" alt="" data-mono="Al" data-color="#A5915F">
-            <span>Altium Designer</span>
-          </a>
-          <a href="https://developer.nvidia.com/embedded/jetson-nano-developer-kit" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/nvidia/76B900" alt="" data-mono="NV" data-color="#76B900">
-            <span>Jetson Nano</span>
-          </a>
-          <a href="https://platformio.org/" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#F58220">PIO</span>
-            <span>PlatformIO</span>
-          </a>
-          <a href="https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#006B9C">MT</span>
-            <span>ModusToolbox</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="skill-category-card">
-        <h3 data-i18n="skills.fpga">FPGA &amp; hardware acceleration</h3>
-        <p class="xfactor-sub" data-i18n="skills.fpgaSub">Digitale logica en SoC-ontwikkeling</p>
-        <div class="skill-badges">
-          <a href="https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis.html" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#B24C2D">VI</span>
-            <span>Vitis</span>
-          </a>
-          <a href="https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado.html" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#E06B2F">VD</span>
-            <span>Vivado</span>
-          </a>
-          <a href="https://www.pynq.io/" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#0B6E99">PY</span>
-            <span>PYNQ-Z2</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="skill-category-card">
-        <h3 data-i18n="skills.networks">Netwerken &amp; protocollen</h3>
-        <p class="xfactor-sub" data-i18n="skills.networksSub">Communicatiestandaarden</p>
-        <div class="skill-badges">
-          <a href="https://mqtt.org/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/mqtt/660066" alt="" data-mono="MQ" data-color="#660066">
-            <span>MQTT</span>
-          </a>
-          <a href="https://lora-alliance.org/" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#1F3D2C">LoRa</span>
-            <span>LoRa</span>
-          </a>
-          <a href="https://www.bluetooth.com/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/bluetooth/0082FC" alt="" data-mono="BT" data-color="#0082FC">
-            <span>Bluetooth BLE</span>
-          </a>
-          <a href="https://zeromq.org/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/zeromq/DF0000" alt="" data-mono="ØM" data-color="#DF0000">
-            <span>ZeroMQ</span>
-          </a>
-          <a href="https://www.ssh.com/academy/ssh" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/openssh/231F20" alt="" data-mono="SSH" data-color="#231F20">
-            <span>SSH</span>
-          </a>
-          <a href="https://nodered.org/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/nodered/8F0000" alt="" data-mono="NR" data-color="#8F0000">
-            <span>Node-RED</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="skill-category-card">
-        <h3 data-i18n="skills.automation">Automatisering</h3>
-        <p class="xfactor-sub" data-i18n="skills.automationSub">PLC &amp; domotica</p>
-        <div class="skill-badges">
-          <a href="https://www.beckhoff.com/" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#E4501E">BK</span>
-            <span>Beckhoff PLC</span>
-          </a>
-          <a href="https://www.beckhoff.com/en-en/products/automation/twincat/" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#B83A12">TC3</span>
-            <span>TwinCAT 3</span>
-          </a>
-          <a href="https://www.loxone.com/" target="_blank" rel="noopener" class="skill-badge">
-            <span class="skill-mono" style="--mono:#69C350">LX</span>
-            <span>Loxone</span>
-          </a>
-          <a href="https://www.home-assistant.io/" target="_blank" rel="noopener" class="skill-badge">
-            <img class="skill-icon" src="https://cdn.simpleicons.org/homeassistant/18BCF2" alt="" data-mono="HA" data-color="#18BCF2">
-            <span>Home Assistant</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- projectkaarten -->
-<section id="projecten" class="section">
-  <div class="section-heading">
-    <div>
-      <p class="section-kicker mono" data-i18n="projects.kicker">Geselecteerd werk · 02</p>
-      <h2 data-i18n="projects.title">Mijn projecten</h2>
-      <p class="section-lead" data-i18n="projects.lead">
-        Projecten waarin ik hardware, embedded software, C en industriële automatisering
-        samenbreng. Elk project toont mijn rol, het resultaat en de gebruikte technologie.
-      </p>
-    </div>
-    <span class="section-index mono">PROJECTS / 02</span>
+<section id="projecten">
+  <h2><span lang="nl">Projecten</span><span lang="en">Projects</span></h2>
+  <p class="sub" lang="nl">Van nieuw naar oud. Bij elk project staat wat ik zelf deed.</p><p class="sub" lang="en">Newest first. Each project shows what I did myself.</p>
+  <div class="trace">
+  <article class="project" id="visionvalidatie">
+<h3><span lang="nl">VisionValidatie: testopstelling voor een busdashboard</span><span lang="en">VisionValidatie: test setup for a bus dashboard</span></h3>
+<p class="meta"><span lang="nl">2026, lopend project voor Brightest, team van drie</span><span lang="en">2026, ongoing project for Brightest, team of three</span></p>
+<p lang="nl">Een testopstelling die controleert of het dashboard van een elektrische bus toont wat het moet tonen. Een ESP32 vergelijkt de CAN-berichten met wat een camera op het dashboard ziet.</p><p lang="en">A test setup that checks whether the dashboard of an electric bus shows what it should. An ESP32 compares the CAN messages with what a camera sees on the dashboard.</p>
+<h4><span lang="nl">Wat ik deed</span><span lang="en">What I did</span></h4>
+<ul><li><span lang="nl">De camera en de beeldvalidatie: herkennen welke lampjes en symbolen branden op basis van kleur (HSV).</span><span lang="en">The camera and the image validation: detecting which lights and symbols are on, based on colour (HSV).</span></li><li><span lang="nl">De resultaten doorsturen via MQTT.</span><span lang="en">Sending the results over MQTT.</span></li></ul>
+<p><strong><span lang="nl">Resultaat:</span><span lang="en">Result:</span></strong> <span lang="nl">Nog bezig.</span><span lang="en">Still in progress.</span></p>
+<p class="tech">ESP32, camera, HSV-kleurdetectie, CAN, MQTT</p>
+</article><article class="project" id="intercom">
+<h3><span lang="nl">Intercom: live audio over het netwerk</span><span lang="en">Intercom: live audio over the network</span></h3>
+<p class="meta"><span lang="nl">2026, vak Innovation, team van drie</span><span lang="en">2026, Innovation course, team of three</span></p>
+<figure><img src="assets/projecten/intercom/GoogleAIYVoiceKits.png" alt="Google AIY Voice Kit, de ontvanger in elke kamer" loading="lazy"><figcaption><span lang="nl">Google AIY Voice Kit, de ontvanger in elke kamer</span><span lang="en">Google AIY Voice Kit, the receiver in each room</span></figcaption></figure>
+<p lang="nl">Een Raspberry Pi stuurt de microfoon live via UDP naar Google AIY Voice Kits in vier kamers, naar één kamer of naar allemaal tegelijk. Een aparte knop speelt een sirene af in het hele systeem.</p><p lang="en">A Raspberry Pi streams the microphone live over UDP to Google AIY Voice Kits in four rooms, to one room or to all of them at once. A separate button plays a siren across the whole system.</p>
+<h4><span lang="nl">Wat ik deed</span><span lang="en">What I did</span></h4>
+<ul><li><span lang="nl">Zender met zes drukknoppen via GPIO en drie threads (microfoon, sirene, knoppen).</span><span lang="en">Transmitter with six push buttons on GPIO and three threads (microphone, siren, buttons).</span></li><li><span lang="nl">Ontvanger met een wachtrij voor de audio, volumeregeling met NumPy en een Flask-dashboard voor volume, mute en doel.</span><span lang="en">Receiver with an audio queue, volume control with NumPy and a Flask dashboard for volume, mute and target.</span></li></ul>
+<p><strong><span lang="nl">Resultaat:</span><span lang="en">Result:</span></strong> <span lang="nl">Werkend systeem met status-LED (rood: gedempt, groen: audio binnen, blauw: stand-by).</span><span lang="en">Working system with a status LED (red: muted, green: audio coming in, blue: standby).</span></p>
+<p class="tech">Python, UDP-sockets, multithreading, Raspberry Pi, Flask, NumPy</p>
+<p><a href="https://github.com/BowenS123/Intercom"><span lang="nl">Code en documentatie op GitHub</span><span lang="en">Code and documentation on GitHub</span></a></p>
+</article><article class="project" id="industry4">
+<h3><span lang="nl">Industry 4.0: geautomatiseerde productielijn</span><span lang="en">Industry 4.0: automated production line</span></h3>
+<p class="meta"><span lang="nl">2025–2026, teamproject met vier studenten</span><span lang="en">2025–2026, team project with four students</span></p>
+<figure><img src="assets/projecten/industry4/0_Final_Result.drawio.png" alt="Opbouw van de productielijn" loading="lazy"><figcaption><span lang="nl">Opbouw van de productielijn</span><span lang="en">Layout of the production line</span></figcaption></figure>
+<p lang="nl">Een lijn die ingrediënten scant, weegt, controleert en mengt. Een Beckhoff-PLC stuurt de transportband, een QR-camera, een robotarm en een mixer aan. Alle onderdelen praten met elkaar via MQTT.</p><p lang="en">A line that scans, weighs, checks and mixes ingredients. A Beckhoff PLC controls the conveyor, a QR camera, a robot arm and a mixer. All parts talk to each other over MQTT.</p>
+<h4><span lang="nl">Wat ik deed</span><span lang="en">What I did</span></h4>
+<ul><li><span lang="nl">De EtherCAT-terminal (EL7332) ingesteld om de DC-motor van de transportband aan te sturen in TwinCAT 3, met NC-as en CoE-parameters.</span><span lang="en">Set up the EtherCAT terminal (EL7332) to drive the conveyor's DC motor in TwinCAT 3, including the NC axis and CoE parameters.</span></li><li><span lang="nl">Aan de PSoC 6-robotarm gewerkt en een timingprobleem tussen FreeRTOS-taken opgespoord en opgelost.</span><span lang="en">Worked on the PSoC 6 robot arm and found and fixed a timing conflict between FreeRTOS tasks.</span></li><li><span lang="nl">De MQTT/JSON-berichten tussen PLC en controllers mee uitgewerkt, en QR-detectie met TwinCAT Vision.</span><span lang="en">Helped design the MQTT/JSON messages between the PLC and controllers, and QR detection with TwinCAT Vision.</span></li><li><span lang="nl">De application note mee geschreven.</span><span lang="en">Co-wrote the application note.</span></li></ul>
+<p><strong><span lang="nl">Resultaat:</span><span lang="en">Result:</span></strong> <span lang="nl">Elk deelsysteem werkt in zijn eigen test. De volledige lijn als één geheel was nog niet afgewerkt.</span><span lang="en">Each subsystem works in its own test. The full line as one system was not finished yet.</span></p>
+<p class="tech">Beckhoff C6105, TwinCAT 3, EtherCAT, TwinCAT Vision, PSoC 6, ESP32, MQTT</p>
+<details><summary><span lang="nl">Meer over dit project</span><span lang="en">More about this project</span></summary>
+<p lang="nl">Wat ik meeneem: test de timing tussen band, camera en robotarm vanaf het begin als één keten, en spreek in het team vooraf duidelijke taken en integratietests af.</p><p lang="en">What I take with me: test the timing between conveyor, camera and robot arm as one chain from the start, and agree on clear roles and integration tests up front.</p>
+<div class="gallery"><figure><img src="assets/projecten/industry4/BeckhoffDashboard.png" alt="Beckhoff-dashboard voor bediening" loading="lazy"><figcaption><span lang="nl">Beckhoff-dashboard voor bediening</span><span lang="en">Beckhoff dashboard for operation</span></figcaption></figure><figure><img src="assets/projecten/industry4/QrVisionScan.png" alt="QR-code gevonden door TwinCAT Vision" loading="lazy"><figcaption><span lang="nl">QR-code gevonden door TwinCAT Vision</span><span lang="en">QR code found by TwinCAT Vision</span></figcaption></figure></div>
+</details>
+<p><a href="https://github.com/BowenS123/2EAI-PEN-2526-Industry4"><span lang="nl">Code en documentatie op GitHub</span><span lang="en">Code and documentation on GitHub</span></a></p>
+</article><article class="project" id="lora">
+<h3><span lang="nl">LoRa-weerstation</span><span lang="en">LoRa weather station</span></h3>
+<p class="meta"><span lang="nl">2025–2026, onderzoeksproject PXL Digital</span><span lang="en">2025–2026, PXL Digital research project</span></p>
+<figure><img src="assets/projecten/lora/ZenderLora.png" alt="De zender met sensoren" loading="lazy"><figcaption><span lang="nl">De zender met sensoren</span><span lang="en">The transmitter with sensors</span></figcaption></figure>
+<p lang="nl">Een sensorbox op batterij meet GPS-positie, temperatuur en licht en stuurt dat via LoRa (868 MHz) naar een Raspberry Pi 5. Die toont alles op een Node-RED-dashboard.</p><p lang="en">A battery-powered sensor box measures GPS position, temperature and light and sends it over LoRa (868 MHz) to a Raspberry Pi 5, which shows everything on a Node-RED dashboard.</p>
+<h4><span lang="nl">Wat ik deed</span><span lang="en">What I did</span></h4>
+<ul><li><span lang="nl">De zender gebouwd: ESP32, sensoren (NEO-6M, DS18B20, LDR) en de Ebyte E220-module.</span><span lang="en">Built the transmitter: ESP32, sensors (NEO-6M, DS18B20, LDR) and the Ebyte E220 module.</span></li><li><span lang="nl">De firmware geschreven en de communicatie met de ontvanger opgezet.</span><span lang="en">Wrote the firmware and set up communication with the receiver.</span></li><li><span lang="nl">Deep sleep toegevoegd, stroomverbruik gemeten en een 3D-geprinte behuizing ontworpen.</span><span lang="en">Added deep sleep, measured power consumption and designed a 3D-printed enclosure.</span></li></ul>
+<p><strong><span lang="nl">Resultaat:</span><span lang="en">Result:</span></strong> <span lang="nl">Een stabiele verbinding over 1,07 km tussen gebouwen op de Corda Campus.</span><span lang="en">A stable link over 1.07 km between buildings on the Corda Campus.</span></p>
+<p class="tech">ESP32, LoRa E220-900T22D, Raspberry Pi 5, Node-RED, PlatformIO, C++</p>
+<details><summary><span lang="nl">Meer over dit project</span><span lang="en">More about this project</span></summary>
+<p lang="nl">De data kwam soms niet aan en de temperatuursensor gaf -125 °C. De oorzaak zat in de hardware: een ontbrekende pull-upweerstand van 4,7 kΩ, de bedrading en de instellingen van de LoRa-module. Les: test elke schakel apart (sensor, ESP32, LoRa, ontvanger, dashboard) voor je alles samenvoegt.</p><p lang="en">Data sometimes did not arrive and the temperature sensor read -125 °C. The cause was in the hardware: a missing 4.7 kΩ pull-up resistor, the wiring and the LoRa module settings. Lesson: test each link on its own (sensor, ESP32, LoRa, receiver, dashboard) before putting it all together.</p>
+<div class="gallery"><figure><img src="assets/projecten/lora/DashboardExample.png" alt="Node-RED-dashboard met live metingen" loading="lazy"><figcaption><span lang="nl">Node-RED-dashboard met live metingen</span><span lang="en">Node-RED dashboard with live readings</span></figcaption></figure><figure><img src="assets/projecten/lora/MapTestDistance.png" alt="Veldtest: 1,07 km" loading="lazy"><figcaption><span lang="nl">Veldtest: 1,07 km</span><span lang="en">Field test: 1.07 km</span></figcaption></figure></div>
+</details>
+<p><a href="https://github.com/BowenS123/PXLDIGITAL_GREEN_PROJECT_RESEARCH_Lora"><span lang="nl">Code en documentatie op GitHub</span><span lang="en">Code and documentation on GitHub</span></a></p>
+</article>
   </div>
 
-  <!-- PROJECT: LoRa -->
-  <article class="project-card">
-    <div class="project-head">
-      <div>
-        <p class="project-kicker mono" data-i18n="lora.kicker">Project onderzoek · PXL Digital Lora Project</p>
-        <h3 data-i18n="lora.title">LoRa-weerstation met Raspberry Pi-dashboard</h3>
-        <p class="entry-meta" data-i18n="lora.meta">September 2025 – januari 2026 · Project onderzoek</p>
-      </div>
-      <div class="project-actions">
-        <span class="project-status"><span class="status-dot"></span><span data-i18n="project.completed">Gerealiseerd</span></span>
-        <a class="btn btn-ghost btn-sm" href="https://github.com/BowenS123/PXLDIGITAL_GREEN_PROJECT_RESEARCH_Lora" target="_blank" rel="noopener">GitHub Repo</a>
-      </div>
-    </div>
-
-    <p class="project-summary" data-i18n="lora.summary">
-      Een batterijgevoede ESP32-sensorbox meet GPS-locatie, temperatuur en lichtniveau en stuurt die
-      via een Ebyte E220-900T22D op 868 MHz naar een Raspberry Pi 5. De ontvanger toont de data op
-      een Node-RED-dashboard en LCD-scherm. Tijdens een veldtest op de Corda Campus bereikte het
-      systeem betrouwbaar <strong>1,07 km</strong> in bebouwd gebied.
-    </p>
-
-    <div class="industry-stats">
-      <div><strong>1,07 km</strong><span data-i18n="lora.rangeStat">betrouwbaar bereik</span></div>
-      <div><strong>143 mA</strong><span data-i18n="lora.activeStat">actieve cyclus</span></div>
-      <div><strong>86 mA</strong><span data-i18n="lora.sleepStat">light-sleep</span></div>
-    </div>
-
-    <div class="project-slideshow" data-slideshow>
-      <div class="slideshow-container">
-        <div class="slide active">
-          <img data-src="ZenderLora.png" alt="De LoRa-zender" loading="lazy">
-          <span class="caption" data-i18n="lora.caption1">De LoRa-zender met sensoren</span>
-        </div>
-        <div class="slide">
-          <img data-src="DashboardExample.png" alt="Node-RED dashboard" loading="lazy">
-          <span class="caption" data-i18n="lora.caption2">Node-RED dashboard met live metingen</span>
-        </div>
-        <div class="slide">
-          <img data-src="ReceiverCaseOutside.png" alt="Behuizing van de ontvanger, buitenkant" loading="lazy">
-          <span class="caption" data-i18n="lora.caption3">Ontvanger in behuizing (buitenkant)</span>
-        </div>
-        <div class="slide">
-          <img data-src="ReceiverCaseInside.png" alt="Behuizing van de ontvanger, binnenkant" loading="lazy">
-          <span class="caption" data-i18n="lora.caption4">Ontvanger in behuizing (binnenkant)</span>
-        </div>
-        <div class="slide">
-          <img data-src="MapTestDistance.png" alt="Afstandstest op de kaart" loading="lazy">
-          <span class="caption" data-i18n="lora.caption5">Veldtest: stabiel bereik van 1,07 km</span>
-        </div>
-        <button class="slide-prev" aria-label="Vorige foto">&#10094;</button>
-        <button class="slide-next" aria-label="Volgende foto">&#10095;</button>
-      </div>
-      <div class="slideshow-dots">
-        <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      </div>
-    </div>
-
-    <div class="tech-stack">
-      <span class="tech-tag">ESP32</span>
-      <span class="tech-tag">LoRa E220-900T22D</span>
-      <span class="tech-tag">NEO-6M GPS</span>
-      <span class="tech-tag">DS18B20</span>
-      <span class="tech-tag">Raspberry Pi 5</span>
-      <span class="tech-tag">Node-RED</span>
-      <span class="tech-tag">PlatformIO</span>
-      <span class="tech-tag">C++ / Python</span>
-    </div>
-
-    <details class="reflectie-block lora-reflection">
-      <summary data-i18n="lora.details">Mijn bijdrage en reflectie</summary>
-      <div class="details-content">
-        <div class="lora-role">
-          <p class="details-eyebrow mono" data-i18n="lora.roleTitle">Mijn bijdrage en reflectie</p>
-          <p data-i18n="lora.contribution">
-            Binnen het team was ik verantwoordelijk voor de zender-sensorbox. Ik stond in voor de
-            hardware-assemblage, de ESP32-firmware en de communicatie tussen de sensorbox en de
-            Raspberry Pi. Tijdens het project ondervond ik problemen met de LoRa-communicatie en de
-            temperatuursensor. Door systematisch de bedrading, de pull-upweerstand, de UART-aansluitingen
-            en de RF-instellingen te controleren, vond ik de oorzaken van deze problemen.
-            Een belangrijk inzicht was dat niet elk probleem in de software zit. Hardwaredetails, zoals
-            een correcte 4,7 kΩ pull-upweerstand en de oriëntatie van de antenne, hadden een grote
-            invloed op het resultaat. Dankzij een verticale antennepolarisatie bereikten we een stabiele
-            afstand van 1,07 km. Ik heb geleerd om complexe systemen stap voor stap te testen: eerst
-            de sensor, daarna de ESP32, vervolgens de LoRa-verbinding en ten slotte het Node-RED-dashboard.
-            In een volgend project zou ik vanaf het begin meer aandacht besteden aan energiebeheer,
-            foutmeldingen en geautomatiseerde testen.
-          </p>
-        </div>
-        <div class="lora-results">
-          <p class="details-eyebrow mono" data-i18n="lora.resultsTitle">Van uitdaging naar inzicht</p>
-          <div class="reflectie-steps">
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="lora.challengeLabel">Uitdaging</span>
-            <p data-i18n="lora.challengeText">De data kwam onregelmatig aan en de DS18B20 gaf foutieve waarden, zoals -125 °C.</p>
-          </div>
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="lora.solutionLabel">Oplossing</span>
-            <p data-i18n="lora.solutionText">Ik controleerde de hardware en communicatie stap voor stap: voedingsspanning, pull-upweerstand, pinout, UART en RF-adressering.</p>
-          </div>
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="lora.takeawayLabel">Wat ik meeneem</span>
-            <p data-i18n="lora.takeawayText">Bij een volgend project test ik elke schakel afzonderlijk voordat ik de volledige keten integreer: sensor, MCU, LoRa, gateway en dashboard.</p>
-          </div>
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="lora.resultLabel">Resultaat</span>
-            <p data-i18n="lora.resultText">Een betrouwbare verbinding van 1,07 km in bebouwd gebied, binnen de wettelijke ETSI-instellingen.</p>
-          </div>
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="lora.nextLabel">Volgende stap</span>
-            <p data-i18n="lora.nextText">Ik wil energiebeheer verbeteren met deep-sleep en systematische packet-lossmetingen toevoegen.</p>
-          </div>
-          </div>
-        </div>
-      </div>
-    </details>
-  </article>
-
-  <!-- PROJECT: Industry 4.0 -->
-  <article class="project-card industry-project">
-    <div class="project-head">
-      <div>
-        <p class="project-kicker mono" data-i18n="industry.kicker">Project engineering · teamproject</p>
-        <h3 data-i18n="industry.title">Industry 4.0: geautomatiseerde verwerkingslijn</h3>
-        <p class="entry-meta" data-i18n="industry.meta">Jaar 2, Project Engineering (43EAI1090/2EAI-PEN), semester 2</p>
-      </div>
-      <div class="project-actions">
-        <span class="project-status"><span class="status-dot"></span><span data-i18n="project.completed">Gerealiseerd</span></span>
-        <a class="btn btn-ghost btn-sm" href="https://github.com/BowenS123/2EAI-PEN-2526-Industry4" target="_blank" rel="noopener">GitHub Repo</a>
-      </div>
-    </div>
-
-    <div class="industry-project-intro">
-      <div>
-        <p class="project-summary" data-i18n="industry.summary">
-          Een semi-geautomatiseerde productielijn voor het identificeren, wegen en verwerken van
-          pannenkoekingrediënten. De Beckhoff PLC coördineert de transportband, QR-camera,
-          robotarm, weegschaal, inductieve sensor en mixer.
-        </p>
-        <div class="industry-stats">
-          <div><strong>4</strong><span data-i18n="industry.modules">hoofdmodules</span></div>
-          <div><strong>QR</strong><span data-i18n="industry.identification">productidentificatie</span></div>
-          <div><strong>MQTT</strong><span data-i18n="industry.communication">JSON-communicatie</span></div>
-        </div>
-      </div>
-      <div class="industry-project-gallery project-slideshow" data-slideshow>
-        <div class="slideshow-container">
-          <div class="slide active">
-            <img src="assets/projecten/industry4/0_Final_Result.drawio.png" alt="Overzicht van de finale Industry 4.0-verwerkingslijn" loading="lazy">
-            <span class="caption">Systeemoverzicht van de productielijn</span>
-          </div>
-          <div class="slide">
-            <img src="assets/projecten/industry4/0_HardwareDiagram.png" alt="Hardwarearchitectuur van het Industry 4.0-systeem" loading="lazy">
-            <span class="caption">Hardwarearchitectuur en koppelingen</span>
-          </div>
-          <div class="slide">
-            <img src="assets/projecten/industry4/Testcamera.png" alt="Test van de visioncamera in TwinCAT" loading="lazy">
-            <span class="caption">Visioncamera testen in TwinCAT</span>
-          </div>
-          <div class="slide">
-            <img src="assets/projecten/industry4/BeckhoffDashboard.png" alt="Beckhoff TwinCAT-dashboard met statuspanelen voor de productielijn" loading="lazy">
-            <span class="caption">Beckhoff-dashboard voor bediening en diagnose</span>
-          </div>
-          <div class="slide">
-            <img src="assets/projecten/industry4/QrVisionScan.png" alt="TwinCAT Vision die een QR-code detecteert met een rode contour" loading="lazy">
-            <span class="caption">QR-code gedetecteerd door TwinCAT Vision</span>
-          </div>
-          <button class="slide-prev" aria-label="Vorige Industry 4.0-foto">&#10094;</button>
-          <button class="slide-next" aria-label="Volgende Industry 4.0-foto">&#10095;</button>
-        </div>
-        <div class="slideshow-dots" aria-label="Industry 4.0-foto's">
-          <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="tech-stack">
-      <span class="tech-tag">Beckhoff TwinCAT 3</span>
-      <span class="tech-tag">PSoC 6 / ModusToolbox</span>
-      <span class="tech-tag">MQTT</span>
-      <span class="tech-tag">EtherCAT</span>
-      <span class="tech-tag">TwinCAT Vision · QR</span>
-      <span class="tech-tag">ESP32</span>
-    </div>
-
-    <details class="reflectie-block">
-      <summary data-i18n="industry.details">Systeemopbouw en mijn rol</summary>
-      <div class="details-content">
-        <h4 data-i18n="industry.roleTitle">Mijn rol in het systeem</h4>
-        <p data-i18n="industry.roleText">
-          Mijn belangrijkste bijdrage was de configuratie van de transportbandmotor via de
-          EL7332 EtherCAT-terminal, inclusief CoE-parameters en de NC-as. Daarnaast werkte ik aan
-          de PSoC6-robotarm en de MQTT-communicatie met de PLC. De berichten werden als JSON
-          verstuurd, zodat commando’s, statussen en foutmeldingen gestructureerd uitgewisseld
-          konden worden. Ook werkte ik mee aan TwinCAT Vision: de GIGE-camera leest in
-          <code>FB_QrVision</code> QR-codes als Mono8-beeld en geeft de scanstatus door aan de
-          PLC. Tot slot schreef ik mee aan de Application Note en documenteerde ik de technische
-          werking, tests en gebruikersbediening.
-        </p>
-
-        <h4 data-i18n="industry.reflectionTitle">Wat ik geleerd heb</h4>
-        <div class="reflectie-steps">
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="industry.phase1Label">Fase 1: Situatie</span>
-            <p data-i18n="industry.phase1Text">Voor de semi-geautomatiseerde productielijn werkte ik aan EtherCAT-motorsturing,
-              de PSoC6-robotarm, MQTT/JSON-communicatie en QR-detectie met TwinCAT Vision.</p>
-          </div>
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="industry.phase2Label">Fase 2: Terugblik</span>
-            <p data-i18n="industry.phase2Text">De afzonderlijke subsystemen werkten betrouwbaar in hun eigen testomgeving.
-              De volledige integratie was nog niet afgerond, waardoor timing en foutafhandeling
-              over de hele lijn verder getest moesten worden.</p>
-          </div>
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="industry.phase3Label">Fase 3: Kernkenmerken</span>
-            <p data-i18n="industry.phase3Text">De modulaire aanpak was een sterke keuze: de PLC coördineert, terwijl de PSoC6
-              en ESP32 hun eigen taak uitvoeren. Duidelijke MQTT-topics, statusfeedback en een
-              overzichtelijke HMI zijn daarbij essentieel.</p>
-          </div>
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="industry.phase4Label">Fase 4: Alternatieven</span>
-            <p data-i18n="industry.phase4Text">Ik zou vooraf een duidelijke rolverdeling, vaste feature branches en gezamenlijke
-              integratietests afspreken. Vooral de timing tussen transportband, vision en robotarm
-              moet vanaf het begin als één keten getest worden.</p>
-          </div>
-          <div class="reflectie-step">
-            <span class="step-label mono" data-i18n="industry.phase5Label">Fase 5: Uitproberen</span>
-            <p data-i18n="industry.phase5Text">Bij een volgende iteratie zou ik eerst de afzonderlijke tests automatiseren en
-              daarna stapsgewijs de volledige cyclus valideren: QR-scan, wegen, metaaldetectie,
-              mengen en foutafhandeling onder continue belasting.</p>
-          </div>
-        </div>
-      </div>
-    </details>
-  </article>
-
-  <!-- PROJECT: C programming & Minesweeper -->
-  <article class="project-card c-project">
-    <div class="project-head">
-      <div>
-        <p class="project-kicker mono" data-i18n="cprogramming.kicker">Eerstejaarsvak · eindproject</p>
-        <h3 data-i18n="cprogramming.title">C programming: Minesweeper</h3>
-        <p class="entry-meta" data-i18n="cprogramming.meta">Jaar 1 · C programming · zelfstandig project</p>
-      </div>
-      <div class="project-actions">
-        <span class="project-status"><span class="status-dot"></span><span data-i18n="project.completed">Gerealiseerd</span></span>
-        <a class="btn btn-ghost btn-sm" href="https://github.com/BowenS123/C-programming" target="_blank" rel="noopener" data-i18n="cprogramming.repo">GitHub Repo</a>
-      </div>
-    </div>
-
-    <div class="c-project-content">
-      <div>
-        <p class="project-summary" data-i18n="cprogramming.summary">
-          Mijn eerste grotere project in C: een terminalversie van Minesweeper. In deze repository staan ook de oefeningen waarmee ik de basis van C leerde, van variabelen en lussen tot functies, arrays en headerbestanden.
-        </p>
-        <div class="tech-stack">
-          <span class="tech-tag">Variabelen &amp; datatypes</span>
-          <span class="tech-tag">Lussen &amp; voorwaarden</span>
-          <span class="tech-tag">Functies</span>
-          <span class="tech-tag">Arrays &amp; strings</span>
-          <span class="tech-tag">Structs &amp; enums</span>
-          <span class="tech-tag">Pointers</span>
-          <span class="tech-tag">Inputvalidatie</span>
-          <span class="tech-tag">Randomisatie</span>
-          <span class="tech-tag">Recursie</span>
-        </div>
-      </div>
-
-      <div class="web-game" data-minesweeper-game>
-        <div class="web-game-head">
-          <div>
-            <p class="project-kicker mono" data-i18n="cprogramming.demoKicker">Browserdemo</p>
-            <h4 data-i18n="cprogramming.demoTitle">Speel Minesweeper</h4>
-          </div>
-          <div class="web-game-actions">
-            <button class="btn btn-ghost btn-sm" type="button" data-game-mode data-i18n="cprogramming.flagMode">Vlagmodus</button>
-            <button class="btn btn-ghost btn-sm" type="button" data-game-reset data-i18n="cprogramming.newGame">Nieuwe game</button>
-          </div>
-        </div>
-        <div class="web-game-meta">
-          <span data-game-status aria-live="polite"></span>
-          <span><span data-i18n="cprogramming.mines">Mijnen</span>: <strong data-game-mines></strong></span>
-        </div>
-        <div class="web-game-board" data-game-board role="grid" aria-label="Minesweeper board"></div>
-        <p class="web-game-help" data-i18n="cprogramming.demoHelp">Klik om een vakje te openen. Rechtsklik om een vlag te plaatsen.</p>
-      </div>
-    </div>
-  </article>
-
-  <!-- PROJECT: Intercom -->
-  <article class="project-card industry-project intercom-project">
-    <div class="project-head">
-      <div>
-        <p class="project-kicker mono" data-i18n="intercom.kicker">Project Innovation · teamproject</p>
-        <h3 data-i18n="intercom.title">Intercom: realtime audio over het netwerk</h3>
-        <p class="entry-meta" data-i18n="intercom.meta">Jaar 3 · Innovation · teamproject met drie studenten</p>
-      </div>
-      <div class="project-actions">
-        <span class="project-status"><span class="status-dot"></span><span data-i18n="timeline.statusDone">Afgerond</span></span>
-        <a class="btn btn-ghost btn-sm" href="https://github.com/BowenS123/Intercom" target="_blank" rel="noopener">GitHub Repo</a>
-      </div>
-    </div>
-
-    <div class="intercom-intro">
-    <p class="project-summary" data-i18n="intercom.summary">
-      Een netwerkgebaseerd intercomsysteem met een Raspberry Pi als centrale zender en Google AIY Voice Kits
-      als ontvangers in de kamers. De microfoon wordt live gestreamd via UDP naar één kamer of naar alle
-      kamers tegelijk. Met een aparte knop speel je een alarmgeluid (sirene) af in het hele systeem.
-    </p>
-
-    <figure class="intercom-figure">
-      <img src="assets/projecten/intercom/GoogleAIYVoiceKits.png" alt="Google AIY Voice Kit, de ontvanger van het intercomsysteem" loading="lazy" onerror="if(!this.dataset.fallback){this.dataset.fallback='1';this.src='https://raw.githubusercontent.com/BowenS123/Intercom/main/Resources/GoogleAIYVoiceKits.png';}else{this.closest('figure').hidden=true;}">
-      <figcaption data-i18n="intercom.photoCaption">Google AIY Voice Kit: de ontvanger in elke kamer</figcaption>
-    </figure>
-
-    <div class="industry-stats">
-      <div><strong>4</strong><span data-i18n="intercom.statRooms">kamers + alle kamers</span></div>
-      <div><strong>UDP</strong><span data-i18n="intercom.statStream">live audiostream</span></div>
-      <div><strong>16 kHz</strong><span data-i18n="intercom.statAudio">mono, 16-bit audio</span></div>
-    </div>
-    </div>
-
-    <div class="tech-stack">
-      <span class="tech-tag">Python</span>
-      <span class="tech-tag">UDP-sockets</span>
-      <span class="tech-tag">Multithreading</span>
-      <span class="tech-tag">Raspberry Pi</span>
-      <span class="tech-tag">Google AIY Voice Kit</span>
-      <span class="tech-tag">Flask</span>
-      <span class="tech-tag">NumPy</span>
-      <span class="tech-tag">GPIO</span>
-    </div>
-
-    <details class="reflectie-block">
-      <summary data-i18n="intercom.details">Hoe het systeem werkt</summary>
-      <div class="details-content">
-        <div class="reflectie-steps system-flow">
-          <div class="reflectie-step system-step">
-            <span class="step-label mono" data-i18n="intercom.sender">Zender</span>
-            <p data-i18n="intercom.senderText">De Raspberry Pi leest zes drukknoppen via GPIO: vier kamers, één knop voor alle kamers en één sirene-knop. De microfoon wordt opgenomen met arecord en in pakketjes van 4096 bytes via UDP naar de gekozen kamers gestuurd. Drie threads draaien tegelijk: microfoon, sirene en knoppen.</p>
-          </div>
-          <div class="reflectie-step system-step">
-            <span class="step-label mono" data-i18n="intercom.network">Netwerk</span>
-            <p data-i18n="intercom.networkText">De gekozen kamer wordt bepaald door het doel-IP-adres. De audiopakketjes gaan via UDP rechtstreeks naar één ontvanger of gelijktijdig naar alle kamers, zonder dat een centrale server de audio moet verwerken.</p>
-          </div>
-          <div class="reflectie-step system-step">
-            <span class="step-label mono" data-i18n="intercom.receiver">Ontvanger</span>
-            <p data-i18n="intercom.receiverText">De AIY Voice Kit ontvangt de pakketjes in een aparte thread en zet ze in een wachtrij. Een tweede thread past het volume aan met NumPy en speelt het geluid af via aplay. Een Flask-dashboard (poort 8080) toont de status en laat toe om het volume, de mute en het zendtarget te beheren.</p>
-          </div>
-          <div class="reflectie-step system-step">
-            <span class="step-label mono" data-i18n="intercom.controls">Bediening en status</span>
-            <p data-i18n="intercom.controlsText">Het dashboard beheert volume, mute en zenddoel. De status-LED geeft meteen feedback: rood is gedempt, groen betekent dat audio binnenkomt en blauw staat voor stand-by. De fysieke knop op de kit schakelt mute in of uit.</p>
-          </div>
-        </div>
-      </div>
-    </details>
-  </article>
-
-  <!-- PROJECT TEMPLATE: kopieer dit blok voor een nieuw project -->
-  <article class="project-card project-template" aria-label="Template voor een toekomstig project">
-    <div class="template-mark mono">+</div>
-    <div>
-      <p class="project-kicker mono">Project template · klaar voor invulling</p>
-      <h3>Jouw volgende project</h3>
-      <p class="project-summary">
-        Voeg hier een korte beschrijving toe van het probleem, jouw oplossing en het resultaat.
-        Gebruik de bestaande projectkaart als basis voor foto’s, technologieën en reflectie.
-      </p>
-      <div class="tech-stack">
-        <span class="tech-tag">Technologie</span>
-        <span class="tech-tag">Jouw rol</span>
-        <span class="tech-tag">Resultaat</span>
-      </div>
-      <p class="template-hint mono">Kopieer dit artikel in index.html en vervang de voorbeeldtekst.</p>
-    </div>
-  </article>
+  <h3 class="small-title"><span lang="nl">Kleinere projecten</span><span lang="en">Smaller projects</span></h3>
+  <ul class="small">
+  <li><a href="https://github.com/BowenS123/SOC_CAR">SOC_CAR</a> <span lang="nl">Robotwagen aangestuurd door een PYNQ-Z2 (Zynq) met eigen IP voor motoren, snelheidssensoren, ultrasone sensor en IMU.</span><span lang="en">Robot car driven by a PYNQ-Z2 (Zynq) with custom IP for motors, speed sensors, ultrasonic sensor and IMU.</span></li><li><a href="https://github.com/BowenS123/mtb-task-robotcar-BowenS123">Autonome robotwagen</a> <span lang="nl">PSoC 6-wagen die een parcours rijdt en obstakels ontwijkt, met CapSense, IMU en ultrasone sensoren.</span><span lang="en">PSoC 6 car that drives a course and avoids obstacles, using CapSense, IMU and ultrasonic sensors.</span></li><li><a href="https://github.com/BowenS123/Soldeerstation">Soldeerstation</a> <span lang="nl">Mijn eerste PCB: schema, layout in Altium, behuizing en stuklijst.</span><span lang="en">My first PCB: schematic, Altium layout, enclosure and bill of materials.</span></li><li><a href="https://github.com/BowenS123/zmq-casino-app">ZeroMQ-casino</a> <span lang="nl">Qt/C++-applicatie met geavanceerde ZeroMQ-patronen (pub/sub, last value cache, heartbeat).</span><span lang="en">Qt/C++ application using advanced ZeroMQ patterns (pub/sub, last value cache, heartbeat).</span></li><li><a href="https://github.com/BowenS123/C-programming">C programming</a> <span lang="nl">Oefeningen uit het eerste jaar en een terminalversie van Minesweeper.</span><span lang="en">First-year exercises and a terminal version of Minesweeper.</span></li>
+  </ul>
 </section>
 
-<!-- live repo lijst -->
-<section id="github" class="section section-alt">
-  <div class="section-inner">
-    <div class="github-feed-head">
-      <div>
-        <h2 data-i18n="github.title">Live vanaf GitHub</h2>
-        <p class="section-lead" style="margin-top:0.4rem;">
-          <span data-i18n="github.lead">Automatisch gesynchroniseerd met mijn profiel</span> (<a href="https://github.com/BowenS123" target="_blank" rel="noopener">@BowenS123</a>).
-        </p>
-      </div>
-      <span class="github-status mono" id="githubStatus">repos laden…</span>
-    </div>
-
-    <div class="contribution-box">
-      <h3 data-i18n="github.activity">GitHub-activiteit</h3>
-      <div class="contribution-chart-container">
-        <img src="https://ghchart.rshah.org/1F3D2C/BowenS123" alt="GitHub-contributiegrafiek van BowenS123" loading="lazy">
-      </div>
-    </div>
-
-    <div class="repo-grid" id="repoGrid">
-      <p class="repo-placeholder">GitHub-repositories worden geladen…</p>
-    </div>
-  </div>
+<section id="vaardigheden">
+  <h2><span lang="nl">Vaardigheden</span><span lang="en">Skills</span></h2>
+  <dl class="skills">
+  <dt><span lang="nl">Programmeren</span><span lang="en">Programming</span></dt><dd>C, C++, Python, CUDA, PLC (TwinCAT 3)</dd><dt><span lang="nl">Embedded</span><span lang="en">Embedded</span></dt><dd>ESP32, PSoC 6, PYNQ-Z2 (Zynq), Raspberry Pi, Jetson Nano, Arduino, FreeRTOS</dd><dt><span lang="nl">FPGA</span><span lang="en">FPGA</span></dt><dd>Vivado, Vitis, <span lang="nl">eigen AXI-IP</span><span lang="en">custom AXI IP</span></dd><dt><span lang="nl">Automatisering</span><span lang="en">Automation</span></dt><dd>Beckhoff PLC, TwinCAT 3, EtherCAT, OPC UA, Loxone, Home Assistant</dd><dt><span lang="nl">Communicatie</span><span lang="en">Communication</span></dt><dd>MQTT, LoRa, CAN, UDP, ZeroMQ, Bluetooth LE, Node-RED</dd><dt><span lang="nl">Hardware</span><span lang="en">Hardware</span></dt><dd>Altium Designer, solderen en meten, 3D-printen</dd>
+  </dl>
 </section>
 
-<!-- tijdlijn -->
-<section id="tijdlijn" class="section">
-  <div class="section-inner">
-    <p class="section-kicker mono" data-i18n="timeline.kicker">Ontwikkeling · van basis naar systeem</p>
-    <h2 data-i18n="timeline.title">Mijn projecttijdlijn</h2>
-    <p class="section-lead" data-i18n="timeline.lead">Van elektronica en embedded systemen naar geïntegreerde productielijnen: hier zie je hoe mijn projecten zich doorheen de opleiding ontwikkelden.</p>
-
-    <div class="project-timeline">
-      <article class="timeline-project">
-        <div class="timeline-marker mono">Jaar 1</div>
-        <div class="timeline-project-body">
-          <p class="timeline-status" data-i18n="timeline.statusDone">Afgerond</p>
-          <p class="project-kicker mono" data-i18n="timeline.foundation">Fundament</p>
-          <h3 data-i18n="timeline.foundationTitle">Elektronica, microcontrollers en PCB-design</h3>
-          <p data-i18n="timeline.foundationText">Ik bouwde de basis op in C, digitale technieken, mechatronica en hardwareproductie. Daardoor leerde ik schakelingen niet alleen ontwerpen, maar ook meten, testen en documenteren.</p>
-          <div class="tech-stack"><span class="tech-tag">C</span><span class="tech-tag">Microcontrollers</span><span class="tech-tag">PCB design</span></div>
-        </div>
-      </article>
-      <article class="timeline-project">
-        <div class="timeline-marker mono">Jaar 1</div>
-        <div class="timeline-project-body">
-          <p class="timeline-status" data-i18n="timeline.statusDone">Afgerond</p>
-          <p class="project-kicker mono" data-i18n="timeline.cKicker">Eerstejaarsvak · eindproject</p>
-          <h3><a href="#projecten" data-i18n="timeline.cTitle">C programming: Minesweeper</a></h3>
-          <p data-i18n="timeline.cText">Mijn eerste grotere programmeerproject in C. Ik oefende met functies, arrays, structs, enums, inputvalidatie en recursie door een speelbare terminalversie van Minesweeper te bouwen.</p>
-          <div class="tech-stack"><span class="tech-tag">C11</span><span class="tech-tag">Functies</span><span class="tech-tag">Arrays</span><span class="tech-tag">Recursie</span></div>
-        </div>
-      </article>
-      <article class="timeline-project">
-        <div class="timeline-marker mono">Jaar 2</div>
-        <div class="timeline-project-body">
-          <p class="timeline-status" data-i18n="timeline.statusDone">Afgerond</p>
-          <p class="project-kicker mono" data-i18n="timeline.loraKicker">Project onderzoek</p>
-          <h3><a href="#projecten" data-i18n="timeline.loraTitle">LoRa GPS-tracker</a></h3>
-          <p data-i18n="timeline.loraText">Een eerste volledig systeemproject: sensordata verzamelen met een ESP32, draadloos versturen via LoRa en visualiseren op een Raspberry Pi-dashboard.</p>
-          <div class="tech-stack"><span class="tech-tag">ESP32</span><span class="tech-tag">LoRa</span><span class="tech-tag">GPS</span><span class="tech-tag">Raspberry Pi</span></div>
-        </div>
-      </article>
-      <article class="timeline-project">
-        <div class="timeline-marker mono">Jaar 2</div>
-        <div class="timeline-project-body">
-          <p class="timeline-status is-open" data-i18n="timeline.statusOpen">Prototype klaar, integratie loopt nog</p>
-          <p class="project-kicker mono" data-i18n="timeline.industryKicker">Project engineering</p>
-          <h3><a href="#projecten" data-i18n="timeline.industryTitle">Industry 4.0-verwerkingslijn</a></h3>
-          <p data-i18n="timeline.industryText">Mijn meest geïntegreerde project tot nu toe: PLC-automatisatie, TwinCAT Vision voor QR-scanning, MQTT-communicatie, een robotarm en een ESP32-mixer in één productielijn.</p>
-          <div class="tech-stack"><span class="tech-tag">TwinCAT</span><span class="tech-tag">MQTT</span><span class="tech-tag">TwinCAT Vision</span><span class="tech-tag">Embedded C++</span></div>
-        </div>
-      </article>
-      <article class="timeline-project">
-        <div class="timeline-marker mono">Jaar 3</div>
-        <div class="timeline-project-body">
-          <p class="timeline-status" data-i18n="timeline.statusDone">Afgerond</p>
-          <p class="project-kicker mono" data-i18n="timeline.intercomKicker">Project Innovation</p>
-          <h3><a href="#projecten" data-i18n="timeline.intercomTitle">Intercom-systeem</a></h3>
-          <p data-i18n="timeline.intercomText">Een intercom over het netwerk: live audio van een Raspberry Pi naar Google AIY Voice Kits via UDP en multithreaded Python, met mute-knop, status-LED's en een webdashboard.</p>
-          <div class="tech-stack"><span class="tech-tag">Python</span><span class="tech-tag">UDP</span><span class="tech-tag">Raspberry Pi</span><span class="tech-tag">Flask</span></div>
-        </div>
-      </article>
-      <article class="timeline-project timeline-project-next">
-        <div class="timeline-marker mono">Volgende stap</div>
-        <div class="timeline-project-body">
-          <p class="project-kicker mono" data-i18n="timeline.nextKicker">In voorbereiding</p>
-          <h3 data-i18n="timeline.nextTitle">Stage en bachelorproef</h3>
-          <p data-i18n="timeline.nextText">De volgende stap is mijn ervaring verdiepen in een professionele omgeving, met focus op embedded software, industriële automatisatie en betrouwbare systeemintegratie.</p>
-          <div class="tech-stack"><span class="tech-tag">Stage</span><span class="tech-tag">Bachelorproef</span></div>
-        </div>
-      </article>
-    </div>
-  </div>
+<section id="over">
+  <h2><span lang="nl">Over mij</span><span lang="en">About</span></h2>
+  <p lang="nl">Ik ben begonnen met elektromechanica in het secundair. Daar leerde ik motoren, aandrijvingen en PLC's kennen, en tijdens een stage bij Eltec Dexis onderhield ik industriële elektromotoren. Daarna wilde ik ook de software achter die systemen begrijpen, dus koos ik Elektronica-ICT.</p><p lang="en">I started with electromechanics in secondary school. There I learned about motors, drives and PLCs, and during an internship at Eltec Dexis I maintained industrial electric motors. After that I also wanted to understand the software behind those systems, so I chose Electronics-ICT.</p>
+  <p lang="nl">Naast mijn studie werk ik als orderpicker bij Lidl in Genk. Thuis automatiseer ik mijn kamer met Home Assistant.</p><p lang="en">Alongside my studies I work as an order picker at Lidl in Genk. At home I automate my room with Home Assistant.</p>
+  <ol class="path">
+    <li><span class="year">2023</span> <span lang="nl">TSO Elektromechanica, Provinciale School Diepenbeek</span><span lang="en">Secondary technical education in electromechanics, Provinciale School Diepenbeek</span></li>
+    <li><span class="year">2024–2027</span> <span lang="nl">Bachelor Elektronica-ICT, PXL Hogeschool</span><span lang="en">Bachelor of Electronics-ICT, PXL University of Applied Sciences</span></li>
+    <li><span class="year">2027</span> <span lang="nl">Stage en bachelorproef</span><span lang="en">Internship and bachelor's thesis</span></li>
+  </ol>
+  <h3><span lang="nl">Certificaten</span><span lang="en">Certificates</span></h3>
+  <ul>
+    <li><a href="assets/certificaten/Bowen_Liang_NVIDIA.pdf">NVIDIA – Fundamentals of Accelerated Computing with CUDA C/C++</a> (2025)</li>
+    <li><span lang="nl">VCA Basisveiligheid (geldig tot 2032)</span><span lang="en">VCA basic safety (valid until 2032)</span></li>
+  </ul>
+  <h3><span lang="nl">Talen</span><span lang="en">Languages</span></h3>
+  <p lang="nl">Nederlands (moedertaal), Engels (vloeiend)</p><p lang="en">Dutch (native), English (fluent)</p>
 </section>
 
-<!-- certificaten -->
-<section id="certificaten" class="section section-alt">
-  <div class="section-inner">
-    <h2 data-i18n="certificates.title">Certificaten &amp; activiteiten</h2>
-    <p class="section-lead" data-i18n="certificates.lead">Certificaten van behaalde cursussen en overige relevante activiteiten.</p>
-
-    <div class="table-scroll">
-      <table class="log-table">
-        <thead>
-          <tr><th scope="col">Activiteit</th><th scope="col">Type</th><th scope="col">Datum</th><th scope="col">Bewijs</th><th scope="col">Status</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td data-label="Activiteit">Fundamentals of Accelerated Computing with CUDA C/C++</td>
-            <td data-label="Type">Certificaat</td>
-            <td data-label="Datum">21/02/2025</td>
-            <td data-label="Bewijs"><a href="assets/certificaten/Bowen_Liang_NVIDIA.pdf" target="_blank" rel="noopener" data-i18n="certificates.view">Bekijk</a></td>
-            <td data-label="Status" class="status" data-i18n="certificates.completed">voltooid</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
+<section id="contact">
+  <h2>Contact</h2>
+  <p lang="nl">Heb je een stageplaats of een vraag over een project? Stuur me een mail.</p><p lang="en">Do you have an internship or a question about a project? Send me an email.</p>
+  <p><a href="mailto:bowen.liang@student.pxl.be">bowen.liang@student.pxl.be</a><br><a href="https://github.com/BowenS123">github.com/BowenS123</a><br>Diepenbeek, <span lang="nl">België</span><span lang="en">Belgium</span></p>
 </section>
-
-<!-- contact -->
-<section id="contact" class="section contact-section">
-  <div class="section-inner">
-    <h2>Contact</h2>
-    <p data-i18n="contact.lead">Wil je meer weten over mijn projecten en vaardigheden?</p>
-    <div class="contact-links">
-      <a class="btn btn-ghost" href="https://github.com/BowenS123" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn btn-ghost" href="mailto:bowen.liang@student.pxl.be">bowen.liang@student.pxl.be</a>
-    </div>
-  </div>
-</section>
-
 </main>
 
-<footer class="footer">
-  <p><span data-i18n="footer.text">Portfolio Elektronica-ICT van Bowen Liang. Laatst bijgewerkt:</span> <span id="updateDate"></span>.</p>
-</footer>
-
-<script src="script.js?v=translations-1"></script>
+<footer><span lang="nl">Gemaakt door Bowen Liang, december 2026.</span><span lang="en">Made by Bowen Liang, December 2026.</span></footer>
+<script src="script.js"></script>
 </body>
 </html>
